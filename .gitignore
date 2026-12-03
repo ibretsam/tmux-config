@@ -1,0 +1,8 @@
+# Only the reviewed configuration snapshot is tracked.
+/*
+!/.gitignore
+!/.tmux.conf
+!/README.md
+!/plugins.lock.json
+!/plugin-config/
+.DS_Store

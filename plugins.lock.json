@@ -1,0 +1,45 @@
+{
+  "tmux_version": "3.6a",
+  "plugins": [
+    {
+      "directory": "tmux",
+      "repository": "https://github.com/catppuccin/tmux",
+      "commit": "768a550743de659fd670bd05f54dd62f5d18ec2a"
+    },
+    {
+      "directory": "tmux-continuum",
+      "repository": "https://github.com/tmux-plugins/tmux-continuum",
+      "commit": "0698e8f4b17d6454c71bf5212895ec055c578da0"
+    },
+    {
+      "directory": "tmux-nerd-font-window-name",
+      "repository": "https://github.com/joshmedeski/tmux-nerd-font-window-name",
+      "commit": "ab9c2cd2bfbbcf6f85ffff359d69b6a8712daf05"
+    },
+    {
+      "directory": "tmux-resurrect",
+      "repository": "https://github.com/tmux-plugins/tmux-resurrect",
+      "commit": "cff343cf9e81983d3da0c8562b01616f12e8d548"
+    },
+    {
+      "directory": "tmux-sessionx",
+      "repository": "https://github.com/omerxx/tmux-sessionx",
+      "commit": "fe704934f8cec16f07fcb9e722ed868fd769c647"
+    },
+    {
+      "directory": "tmux-which-key",
+      "repository": "https://github.com/alexwforsythe/tmux-which-key",
+      "commit": "1f419775caf136a60aac8e3a269b51ad10b51eb6"
+    },
+    {
+      "directory": "tmux-yank",
+      "repository": "https://github.com/tmux-plugins/tmux-yank",
+      "commit": "acfd36e4fcba99f8310a7dfb432111c242fe7392"
+    },
+    {
+      "directory": "tpm",
+      "repository": "https://github.com/tmux-plugins/tpm",
+      "commit": "99469c4a9b1ccf77fade25842dc7bafbc8ce9946"
+    }
+  ]
+}
